@@ -95,17 +95,23 @@ At a confidence threshold of 0.25, the model detected five people. Increasing th
 
 A lower threshold retains more potential detections, while a higher threshold filters uncertain predictions. However, a higher confidence threshold does not necessarily guarantee better detection accuracy.
 
-## Testing
+## Validation
 
-The reporting script was tested using pytest.
+The reporting script was validated against the provided sample
+JSON and generated model predictions.
 
-```bash
-python -m pytest tests/ -v
-```
+The following cases were checked:
 
-The test suite covers basic person counting, confidence boundaries, empty input, empty frames, tie-breaking, threshold comparison, missing files, invalid JSON and invalid thresholds.
+- Person counting at different confidence thresholds
+- Confidence equal to the threshold
+- Empty input and frames with zero detections
+- Tie-breaking between frames
+- Missing files and invalid JSON
+- Invalid confidence thresholds
 
-The provided sample JSON was also tested and produced the expected frame counts of 1, 2 and 0 at a threshold of 0.50, with a total of 3 and frame 2 as the highest-count frame.
+The provided sample JSON produced the expected frame counts
+of 1, 2 and 0 at a threshold of 0.50, with a total of 3
+and frame 2 as the highest-count frame.
 
 ## Limitations
 
