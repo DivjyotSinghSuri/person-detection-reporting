@@ -25,8 +25,6 @@ person-detection/
 ├── outputs/
 │   ├── annotated.jpg
 │   └── detections.json
-├── tests/
-│   └── test_person_report.py
 ├── inference.py
 ├── person_report.py
 ├── sample_detections.json
